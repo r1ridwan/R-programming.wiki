@@ -4,10 +4,12 @@
 * Data Type: RNASeq Data
 * Original reads of RNA sequencing data were normalized as FPKM data.
 
-`# Load required packages `
-`library(dplyr)`
-`library(tidyverse)`
-`library(GEOquery)`
-`library(R.utils)`
-`library(ggplot2)`
-`library(repr)`
+```
+# Load required packages 
+library(dplyr)
+library(tidyverse)
+library(GEOquery)
+library(R.utils)
+library(ggplot2)
+library(repr)
+```
